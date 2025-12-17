@@ -9,9 +9,9 @@ insert into tb_categoria(descricao) values('Oficina');
 insert into tb_atividade (categoria_id, nome, descricao, preco) values(1, 'Curso de HTML', 'Aprenda HTML de forma prática', 80.00);
 insert into tb_atividade (categoria_id, nome, descricao, preco) values(2, 'Oficina de Github', 'Controle versões de seus projetos', 50.00);
 
-insert into tb_bloco(atividade_id, inicio, fim) values(1, TIMESTAMP WITH TIME ZONE '2022-07-25T13:00:00Z', TIMESTAMP WITH TIME ZONE '2022-07-25T13:00:00Z');
-insert into tb_bloco(atividade_id, inicio, fim) values(2, TIMESTAMP WITH TIME ZONE '2022-07-25T13:00:00Z', TIMESTAMP WITH TIME ZONE '2022-07-25T13:00:00Z');
-insert into tb_bloco(atividade_id, inicio, fim) values(2, TIMESTAMP WITH TIME ZONE '2022-07-25T13:00:00Z', TIMESTAMP WITH TIME ZONE '2022-07-25T13:00:00Z');
+insert into tb_bloco(atividade_id, inicio, fim) values(1, TIMESTAMP WITH TIME ZONE '2017-09-25T08:00:00Z', TIMESTAMP WITH TIME ZONE '2017-09-25T11:00:00Z');
+insert into tb_bloco(atividade_id, inicio, fim) values(2, TIMESTAMP WITH TIME ZONE '2017-09-25T14:00:00Z', TIMESTAMP WITH TIME ZONE '2017-09-25T18:00:00Z');
+insert into tb_bloco(atividade_id, inicio, fim) values(2, TIMESTAMP WITH TIME ZONE '2017-09-26T08:00:00Z', TIMESTAMP WITH TIME ZONE '2017-09-26T11:00:00Z');
 
 insert into tb_participante_atividade(participante_id, atividade_id) values(1, 1);
 insert into tb_participante_atividade(participante_id, atividade_id) values(1, 2);
